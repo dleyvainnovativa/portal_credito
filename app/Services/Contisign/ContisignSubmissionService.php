@@ -219,8 +219,8 @@ class ContisignSubmissionService
             'ConstancePSC'    => $template['PSCreq'] ?? false,
             'OnlyNOM151'      => $template['OnlyNOM151'] ?? false,
             'Fields'          => null,
-            'requireSMS'      => false,
-            // 'requireSMS'      => $template['requireSMS'] ?? false,
+            // 'requireSMS'      => false,
+            'requireSMS'      => $template['requireSMS'] ?? false,
             'signatures'      => $this->buildSignatures($templateKey, $template, $payload),
         ];
 
